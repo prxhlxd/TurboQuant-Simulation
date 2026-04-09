@@ -1,0 +1,4 @@
+Method,TTFT (s),TPS (tokens/s),Peak RAM (GB),MSE Loss
+Baseline (FP16/BF16),81.921,0.27,7.52,0.0
+KIVI (4-bit Scalar),77.825,0.3,7.52,0.009
+TurboQuant (3.5-bit),80.282,0.31,7.52,0.002236
